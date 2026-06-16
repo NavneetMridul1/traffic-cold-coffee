@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <linearGradient id="instaGrad" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0%" stop-color="#feda75"/>
+    <stop offset="25%" stop-color="#fa7e1e"/>
+    <stop offset="50%" stop-color="#d62976"/>
+    <stop offset="75%" stop-color="#962fbf"/>
+    <stop offset="100%" stop-color="#4f5bd5"/>
+  </linearGradient>
+  <rect width="512" height="512" rx="128" fill="url(#instaGrad)"/>
+  <path d="M363.7 97.3H148.3C113 97.3 81.6 128.7 81.6 164v184c0 35.4 31.4 66.7 66.7 66.7h215.4c35.4 0 66.7-31.3 66.7-66.7V164c0-35.3-31.3-66.7-66.7-66.7zm-107.7 296.9c-70.3 0-127.5-57.2-127.5-127.5S185.7 139.2 256 139.2s127.5 57.2 127.5 127.5-57.2 127.5-127.5 127.5zm129.5-215.8a30.2 30.2 0 1 1 0-60.4 30.2 30.2 0 0 1 0 60.4z" fill="#fff" opacity="0.95"/>
+  <circle cx="256" cy="256" r="93.7" fill="none" stroke="#fff" stroke-width="40" opacity="0.9"/>
+</svg>
